@@ -1,0 +1,14 @@
+# Dependabot: GitHub Actions versions only, one grouped pull request a month.
+# Nothing else is listed on purpose: the Docusaurus packages are bumped by hand.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions-all:
+        patterns:
+          - "*"
+    labels:
+      - "dependencies"
